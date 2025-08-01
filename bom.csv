@@ -1,0 +1,20 @@
+Component,Description,Price (USD),Source
+Raspberry Pi Zero 2 W,High-quality Wi-Fi + Bluetooth MCU,14.40,https://thepihut.com/products/raspberry-pi-zero-2
+Breadboard (830 pts),Larger, reusable prototyping board,5.95,https://www.adafruit.com/product/239
+High-Density Jumper Wire Set (120 pcs),Extra long, high-quality wires,10.00,
+Gravity TDS Sensor V2 (Waterproof),Accurate water quality monitoring,14.90,https://www.dfrobot.com/product-1662.html
+Gravity Analog Turbidity Sensor V1.0,Stable and waterproof turbidity sensor,13.70,https://www.robotshop.com/products/gravity-analog-turbidity-sensor
+YF-S201 Water Flow Sensor (Brass body),Durable flow sensor (more accurate),7.90,https://www.ram-e-shop.com/shop/sen-fs300a-water-flow-fs300a-water-flow-meter-sensor-g3-4-flow-range-1-60l-min-7050
+Polypropylene Case with IP65 Sealing,Waterproof enclosure for electronics,15.50,https://www.amazon.eg/-/en/Waterproof-Electrical-Plastic-230x300cmx130cm-CP5001
+0.96" OLED Display (128x64 I2C),Display TDS, turbidity & flow values,5.00,https://thepihut.com/products/oled-display-module-0-96-inch-i2c-iic-128x64
+18650 Lithium Battery Pack (2S 7.4V),Backup power for portable deployments,12.00,https://www.adafruit.com/product/353
+TP4056 Charging & Protection Module,,23.00,https://www.amazon.eg/-/en/Device-Protector-Voltage-Protective-TOVPD1-63-EC/dp/B0DC113DWS
+Boost Converter (5V output),Stable 5V for ESP32 from batteries,3.50,https://www.pololu.com/product/2117
+Waterproof Cable Glands (10-pack),For safely routing sensor cables,34.00,https://www.amazon.eg/-/en/Waterproof-Cable-Glands-PG-Nylon/dp/B0DXLBNCZX
+Premium Power Adapter (12V/24V),Stable wall power for ESP32,43.00,https://www.amazon.eg/-/en/ELECDON-Charger-Aluminum-Adapter-Motorcycle/dp/B09V5CSTX3
+Relay Module (4-channel),Optional control of pump/valves,9.00,https://www.ram-e-shop.com/shop/kit-relay-esp-4-esp8266-wifi-4-relay-module-7641
+MicroSD Card Reader,For local logging of sensor data,39.50,https://www.amazon.eg/-/en/Reader-iPhone-Camera-Adapter-MicroSD/dp/B0D4MC6XBK
+64GB MicroSD Card,Stores months of sensor data,19.00,https://www.amazon.eg/-/en/SanDisk-Extreme-Mirrorless-Lifetime-Warranty/dp/B09X7DY7Q4
+PH Sensor Kit (Optional Upgrade),Monitors acidity for deeper insights,39.50,https://www.dfrobot.com/product-1782.html
+,,,
+Total,,$298.50,
